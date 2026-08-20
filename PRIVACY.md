@@ -6,22 +6,20 @@ Calypstok is designed as a local-first workout app. The information you enter an
 
 Depending on how you use Calypstok, the app may store information such as:
 
-- profile information you enter
-- the training plan you select
-- workout and session information
-- exercise progress and training history
-- user-specific machine weights and related settings
-- calendar and visit-related information
-- optional health measurements you choose to enter (for example body weight, blood pressure, or pulse)
-- basic app preferences (for example repetition preference or monthly workout goal)
+- your profile name;
+- the training plan you select;
+- completed workout and session history;
+- the weights you performed;
+- machine-related weight settings;
+- your training calendar and history;
+- optional body measurements you choose to enter;
+- application preferences such as your language.
 
 This information is used to show your plans, run workouts, remember machine settings, and display history and calendar information in the app.
 
 ## How it works
 
-Core workout, plan, profile, progress, and preference data for these features is kept in local storage on the device. Calypstok does not require an online account to use these features.
-
-The app may open an external browser when you choose to view a linked source for historical calendar content. That action is under your control.
+Calypstok keeps your data in local storage on the device. It does not require an online account to use the app, and your data is not uploaded to a cloud service.
 
 ## Contact
 

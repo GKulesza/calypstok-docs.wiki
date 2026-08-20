@@ -1,6 +1,8 @@
 # Calypstok
 
-Calypstok is a gym workout planning and tracking app built around structured training plans, real gym equipment and individual user profiles.
+Calypstok is a workout companion designed around real gym equipment.
+
+It helps users choose a training plan, follow structured A/B/C training days, remember the weight used on each physical machine, and keep their workout history, training calendar and Gym Bag checklist.
 
 ## Documentation
 
