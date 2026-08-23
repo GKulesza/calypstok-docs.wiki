@@ -13,6 +13,7 @@ It helps users:
 - use exercise alternatives when available;
 - see how machine weights change over time;
 - keep an optional record of basic body measurements;
+- share one device between several people, each keeping their own plan, history and machine weights;
 - keep a training calendar;
 - use a Gym Bag checklist;
 - use the application in Polish or English.

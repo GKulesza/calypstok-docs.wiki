@@ -30,6 +30,10 @@ Alternatives are optional — they do not become additional mandatory exercise c
 
 Completed workouts are recorded and can be viewed through the training calendar and Progress.
 
+## Profiles
+
+Several people can share one device (up to three). Each person keeps their own selected plan, workout history, and remembered machine weights.
+
 ## Progress
 
 Progress helps the user compare the weights used on machines over time.
